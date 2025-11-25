@@ -1,97 +1,102 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# Welcome to this developer test project! 👋
 
-# Getting Started
+This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+## Get started
 
-## Step 1: Start Metro
+1. Install dependencies
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+   ```bash
+   npm install
+   ```
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+2. Start the app
 
-```sh
-# Using npm
-npm start
+   ```bash
+   npx expo start
+   # or
+   npm run android
+   # or
+   npm run ios
+   ```
 
-# OR using Yarn
-yarn start
-```
+# The task
 
-## Step 2: Build and run your app
+### **Objective**
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+This task is designed to evaluate your ability to work with **images, gestures, transformations, and rendering performance** in React Native.
+It simulates a simplified version of the functionality you would implement in the role.
 
-### Android
+---
 
-```sh
-# Using npm
-npm run android
+# 📌 **Task Description**
 
-# OR using Yarn
-yarn android
-```
+You are given 2 images and a json file located in the `task_images` folder in the repository:
 
-### iOS
+* **One photo of a hand** with visible fingernails
+* **Detected nail locations** json file with coordinates
+* **One transparent PNG nail design**
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+Your task is to create a small React Native screen with the following functionality:
 
-```sh
-bundle install
-```
+### ✅ **Requirements**
 
-Then, and every time you update your native dependencies, run:
+1. **Display the hand image** (we will provide the file).
+2. Allow the user to **tap on a specific nail** (we will provide json file with approximate coordinates).
+3. After tapping the nail, **place the nail design PNG** on top of that nail.
+4. Allow the user to interactively adjust the overlay using gestures:
 
-```sh
-bundle exec pod install
-```
+   * **Scale** (pinch)
+   * **Rotate** (two-finger rotation)
+   * **Opacity** (slider UI element)
+5. The design should remain **positioned correctly** on top of the nail as the user manipulates it.
+6. **The interaction must be smooth and responsive** (≥ 30 FPS feel).
+7. You may use **any libraries** you prefer (or even custom modules).
+   Pure JS solutions are acceptable as long as performance remains good.
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+---
 
-```sh
-# Using npm
-npm run ios
+# ✅ **Technical Expectations**
 
-# OR using Yarn
-yarn ios
-```
+* The overlay should visually align with the nail in a way that makes sense (doesn’t need to be pixel-perfect).
+* The design should blend naturally with the hand image (opacity control is the minimum requirement).
+* The UI must not freeze or lag during interactions.
+* Code should be clean, readable, and organized.
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+---
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+# ✅ **Deliverables**
 
-## Step 3: Modify your app
+Please submit:
 
-Now that you have successfully run the app, let's make changes!
+1. A **GitHub repository** (fork this repository and submit the link) containing the project.
+2. A short **README** that includes:
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+   * Libraries used
+   * Your reasoning for important decisions
+   * Any limitations or things you would improve with more time
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+Optional but appreciated: screenshots or a short screen recording of the result.
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+---
 
-## Congratulations! :tada:
+# ✅ **Evaluation Criteria**
 
-You've successfully run and modified your React Native App. :partying_face:
+You will be evaluated on:
 
-### Now what?
+* Code quality and structure
+* Correctness of the functionality
+* Smoothness and performance
+* Understanding of gestures and transformations
+* Ability to work with layered images
+* Professionalism of the overall delivery
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+---
 
-# Troubleshooting
+# ✅ **Time Expectation & Compensation**
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+This task is designed to take **1.5–3 hours** for skilled developers.
 
-# Learn More
 
-To learn more about React Native, take a look at the following resources:
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
